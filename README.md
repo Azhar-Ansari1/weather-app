@@ -6,7 +6,7 @@ It allows users to search for any city and view real-time weather information wi
 ---
 
 ## 🚀 Live Demo
-Coming soon (deploy using Vercel or Netlify)
+https://weather-app-2k4l.onrender.com
 
 ---
 
