@@ -10,8 +10,7 @@ https://weather-app-2k4l.onrender.com
 
 ---
 
-## 📸 Preview
-![Weather App Screenshot](https://via.placeholder.com/800x400.png?text=Weather+App+Preview)
+
 
 ---
 
